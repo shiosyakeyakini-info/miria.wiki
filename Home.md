@@ -10,7 +10,7 @@
   - iOS/iPadOS/macOS: [TestFlight](https://testflight.apple.com/join/X6Q7pE98) 
 
 - 自分でビルドする
-  - [ビルドの手順](../開発者向け#Miriaをビルドする)
+  - [ビルドの手順](./開発者向け#Miriaをビルドする)
 
 ## ログイン
 

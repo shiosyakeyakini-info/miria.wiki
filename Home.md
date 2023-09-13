@@ -5,10 +5,12 @@
 - ストアからインストール
   - [Play Store](https://play.google.com/store/apps/details?id=info.shiosyakeyakini.miria)
   - [App Store](https://apps.apple.com/jp/app/miria/id6449201469)
-- 最新版をGitHubからインストール
-  - [GitHub最新版のリリース](https://github.com/shiosyakeyakini-info/miria/releases/latest)
-- 最新版をTestFlightからインストール
-  - TestFlightはpixivFanbox経由でのURL共有としています。 [pixivFanbox](https://shiosyakeyakini.fanbox.cc/)
+- 最新版をインストール
+  - Android: [GitHub最新版のリリース](https://github.com/shiosyakeyakini-info/miria/releases/latest)(APK)
+  - iOS/iPadOS/macOS: [TestFlight](https://testflight.apple.com/join/X6Q7pE98) 
+
+- 自分でビルドする
+  - [ビルドの手順](../開発者向け#Miriaをビルドする)
 
 ## ログイン
 
@@ -20,3 +22,5 @@
 4. 「次の権限を要求しています〜」という画面が出るので、「許可」を押します
 5. Miriaのアプリに戻り、「認証してきた」を押します
 
+## 開発を支援する
+- [pixivFanbox](https://shiosyakeyakini.fanbox.cc/)

@@ -8,6 +8,8 @@
 - 最新版をインストール
   - Android: [GitHub最新版のリリース](https://github.com/shiosyakeyakini-info/miria/releases/latest)(APK)
   - iOS/iPadOS/macOS: [TestFlight](https://testflight.apple.com/join/X6Q7pE98) 
+  - Windows: [GitHub最新版のリリース](https://github.com/shiosyakeyakini-info/miria/releases/latest)(ZIP)(`x86_64`のみ)
+    - [Windows版のインストール方法](Windows版のインストール)
 
 - 自分でビルドする
   - [ビルドの手順](開発者向け#Miriaをビルドする)

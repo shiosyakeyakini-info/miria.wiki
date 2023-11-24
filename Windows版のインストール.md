@@ -1,4 +1,9 @@
-# Windows版Miriaのインストール方法
+# Windows版の配布について
+Windows版Miriaでは[GitHub Release](https://github.com/shiosyakeyakini-info/miria/releases/latest)にて、`miria-installer_<version>_x64.exe`というファイル名でMiriaインストーラーが配布されるようになりました。**Miriaを利用する場合はMiriaインストーラーを利用することをオススメします。**
+
+以下の項ではZip形式で配布されたMiriaのインストール方法について解説します。
+
+## Windows版Miria(Zip)のインストール方法
 1, [GitHubのリリース](https://github.com/shiosyakeyakini-info/miria/releases/latest)から`miria_<バージョン>_windows-x64.zip`と書かれたZipファイルをダウンロードする。
 
 2, Zipファイルの中に`Miria`と書かれたフォルダが存在するのでそのフォルダを任意の場所（`C:\Program Files\`以下など）に展開する。
@@ -15,7 +20,7 @@ C:\
 
 3, `Miria`フォルダ内にある`miria.exe`をダブルクリックなどで実行すると、Miriaが起動します。
 
-## Miriaのアプリアイコンをメニューに配置したい
+### Miriaのアプリアイコンをメニューに配置したい
 
 1, エクスプローラーで`C:\Users\<ユーザー名>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\`を開く。
 

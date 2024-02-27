@@ -2,18 +2,15 @@
 
 ## インストールのしかた
 
-- ストアからインストール
-  - [App Store](https://apps.apple.com/jp/app/miria/id6449201469)
-  - [Play Store](https://play.google.com/store/apps/details?id=info.shiosyakeyakini.miria)
+[ストアからのインストールについてはこちら](インストール)
 - 最新版をインストール
-  - iOS/iPadOS/macOS: [TestFlight](https://testflight.apple.com/join/X6Q7pE98) 
+  - iOS/iPadOS, macOS: [TestFlight](https://testflight.apple.com/join/X6Q7pE98) 
   - Android: APKファイル
   - Windows: EXEもしくはZIP(`x86_64`のみ)
 - 自分でビルドする
   - [ビルドの手順](開発者向け#Miriaをビルドする)
 
 Android・Windowsの最新版は[GitHub Releaseの最新版](https://github.com/shiosyakeyakini-info/miria/releases/latest)のページの下「Assets」からダウンロードできます
-![GitHub_Release_Assets](https://github.com/shiosyakeyakini-info/miria/assets/66727014/b13fa1c5-4b20-4cef-a2e5-9c9830ef6c60)
 
 ## ログイン
 

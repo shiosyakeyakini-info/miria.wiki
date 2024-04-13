@@ -1,5 +1,5 @@
 # "How to use Miria?" Wiki
-![Miria](assets/images/icon.png)
+![Miria](./assets/images/icon.png)
 
 ## English
 - [[Home]]

@@ -1,0 +1,16 @@
+# "How to use Miria?" Wiki
+![Miria](assets/images/icon.png)
+
+## English
+- [[Home]]
+- [[Install]]
+- [[Basic usage]]
+- [[FAQ]]
+- [[For Developer]]
+
+## 日本語
+- [[ホーム]]
+- [[インストール]]
+- [[基本的な使い方]]
+- [[よくある質問]]
+- [[開発者向け]]

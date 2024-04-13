@@ -1,5 +1,5 @@
 # "How to use Miria?" Wiki
-![Miria](./assets/images/icon.png)
+![Miria](https://github.com/shiosyakeyakini-info/miria/blob/develop/assets/images/icon.png)
 
 ## English
 - [[Home]]

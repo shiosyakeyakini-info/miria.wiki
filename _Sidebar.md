@@ -6,7 +6,7 @@
 - [[Install]]
 - [[Basic usage]]
 - [[FAQ]]
-- [[For Developer]]
+- [[For Developers]]
 
 ## 日本語
 - [[ホーム]]

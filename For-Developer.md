@@ -25,19 +25,19 @@ flutter pub get
 flutter build apk --debug --no-tree-shake-icons
 ```
 
+Output dir: `<miria>/build/app/outputs/flutter-apk/`
+
 ## Linux
 
 ### Dependencies
 
 ```
 Build dependencies:
-  Ubuntu 20.04 ~ 24.04: libsecret-1-dev libmpv-dev
+  - Ubuntu 20.04 ~ 24.04: libsecret-1-dev libmpv-dev
 Install dependencies:
-  Ubuntu 20.04 & 22.04: libsecret-1-0 libmpv1
-  Ubuntu 24.04: libsecret-1-0 libmpv2
+  - Ubuntu 20.04 & 22.04: libsecret-1-0 libmpv1
+  - Ubuntu 24.04: libsecret-1-0 libmpv2
 ```
-
-Output dir: `<miria>/build/app/outputs/flutter-apk/`
 
 ### Build
 

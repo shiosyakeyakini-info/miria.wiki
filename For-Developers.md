@@ -43,9 +43,6 @@ Install dependencies:
 
 1, Install [Flutter SDK](https://docs.flutter.dev/get-started/install/linux/desktop?tab=download)
 
-> [!WARNING]
-> Do ***NOT*** use snap package version.
-
 2, Install dependencies
 
 ```shell
@@ -77,7 +74,7 @@ Output dir: `<miria>/build/linux/x64/release/bundle/`
 #### Snap package
 
 > [!NOTE]
-> Merge Pull Request [#256](https://github.com/shiosyakeyakini-info/miria/pull/256)
+> Support from [v2](https://github.com/shiosyakeyakini-info/miria/issues/572). See [#256](https://github.com/shiosyakeyakini-info/miria/pull/256).
 
 1, Install LXD and snapcraft
 
@@ -85,8 +82,8 @@ Output dir: `<miria>/build/linux/x64/release/bundle/`
 sudo snap install --classic snapcraft
 sudo snap install lxd
 sudo usermod -a -G lxd $USER
-lxd init --minimal
 # reboot
+lxd init --minimal
 ```
 
 2, Clean Flutter plugins
@@ -100,3 +97,5 @@ flutter clean
 ```shell
 snapcraft
 ```
+
+Output dir: `<miria>/`

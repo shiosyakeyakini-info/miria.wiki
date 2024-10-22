@@ -41,7 +41,20 @@ Install dependencies:
 
 ### Build
 
-1, Install [Flutter SDK](https://docs.flutter.dev/get-started/install/linux/desktop?tab=download)
+1, Install [`fvm`](https://fvm.app/documentation/getting-started/installation#pub) and [Flutter Development tools](https://docs.flutter.dev/get-started/install/linux/desktop#development-tools)
+
+```shell
+sudo apt-get update -y && sudo apt-get upgrade -y;
+sudo apt-get install -y \
+      curl git unzip xz-utils \
+      zip libglu1-mesa \
+      clang cmake git \
+      ninja-build pkg-config \
+      libgtk-3-dev liblzma-dev \
+      libstdc++-12-dev
+curl -fsSL https://fvm.app/install.sh | bash
+
+```
 
 2, Install dependencies
 
@@ -56,17 +69,18 @@ sudo apt install libsecret-1-dev libmpv-dev
 git clone https://github.com/shiosyakeyakini-info/miria.git
 ```
 
-4, Get & Update Plugins
+4, Setup Flutter SDK and Plugins
 
 ```shell
 cd miria
-flutter pub get
+fvm install --setup
+fvm flutter pub get
 ```
 
 5, Run build
 
 ```shell
-flutter build linux
+fvm flutter build linux
 ```
 
 Output dir: `<miria>/build/linux/x64/release/bundle/`
@@ -89,7 +103,7 @@ lxd init --minimal
 2, Clean Flutter plugins
 
 ```shell
-flutter clean
+fvm flutter clean
 ```
 
 3, Run snapcraft

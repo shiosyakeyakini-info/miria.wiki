@@ -9,6 +9,7 @@
   - iOS/iPadOS, macOS: [TestFlight](https://testflight.apple.com/join/X6Q7pE98) 
   - Android: APK file
   - Windows: EXE or ZIP(`x86_64` only)
+  - Linux: Snap package files(use command)
 - Self build
   - [[For Developers]]
 

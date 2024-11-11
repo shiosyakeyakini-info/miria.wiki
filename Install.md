@@ -16,7 +16,7 @@
 
 ## 🤖Android
 
-You need to find `miria_vX.X.X+XXX.apk` from GitHub Release Assets.
+You need to find `miria_<app version>.apk` from GitHub Release Assets.
 
 **GitHub Release**: https://github.com/shiosyakeyakini-info/miria/releases
 
@@ -27,7 +27,7 @@ You need to find `miria_vX.X.X+XXX.apk` from GitHub Release Assets.
 
 ## 🪟Windows
 
-You need to find `miria_vX.X.X+XXX_windows-x64.zip` or `miria-installer_vX.X.X+XXX_windows-x64.exe` from GitHub Release Assets.
+You need to find `miria_<app version>_windows-x64.zip` or `miria-installer_<app version>_windows-x64.exe` from GitHub Release Assets.
 
 **GitHub Release**: https://github.com/shiosyakeyakini-info/miria/releases
 
@@ -35,14 +35,14 @@ You need to find `miria_vX.X.X+XXX_windows-x64.zip` or `miria-installer_vX.X.X+X
 > ARM64 version is not provided. Please build your-self.
 
 ## 🐧Linux
-Snap packages are exist, but not uploaded to Snap Store. You need to find `miria_vX.X.X+XXX_amd64.snap` or `miria_vX.X.X+XXX_arm64.snap` from GitHub Release Assets.
+Snap packages are exist, but not uploaded to Snap Store. You need to find `miria_<app version>_amd64.snap` or `miria_<app version>_arm64.snap` from GitHub Release Assets.
 
 **GitHub Release**: https://github.com/shiosyakeyakini-info/miria/releases
 
 When you download Snap package file, you have to run following command in the directory that file exist:
 
 ```shell
-sudo snap install --dangerous ./miria_X.X.X+XXX_xxxxx.snap
+sudo snap install --dangerous ./miria_<app version>_<architecture>.snap
 ```
 > [!NOTE]
 > Doesn't use `snapd`? You can build miria your-self. See [[For Developers#Linux]].

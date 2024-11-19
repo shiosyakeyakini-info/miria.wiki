@@ -35,6 +35,8 @@ You need to find `miria_<app version>_windows-x64.zip` or `miria-installer_<app 
 > ARM64 version is not provided. Please build your-self.
 
 ## 🐧Linux
+
+### Snap package
 Snap packages are exist, but not uploaded to Snap Store. You need to find `miria_<app version>_amd64.snap` or `miria_<app version>_arm64.snap` from GitHub Release Assets.
 
 **GitHub Release**: https://github.com/shiosyakeyakini-info/miria/releases
@@ -44,7 +46,21 @@ When you download Snap package file, you have to run following command in the di
 ```shell
 sudo snap install --dangerous ./miria_<app version>_<architecture>.snap
 ```
+
+### deb package
+You need to find `miria_<app version>_amd64.deb` from GitHub Release Assets.
+
+Supported Environment: Ubuntu 24.04+, amd64
+
+**GitHub Release**: https://github.com/shiosyakeyakini-info/miria/releases
+
+When you download deb package file, you have to run following command in the directory that file exist:
+
+```shell
+sudo apt install ./miria_<app version>_amd64.deb
+```
+
 > [!NOTE]
-> Doesn't use `snapd`? You can build miria your-self. See [[For Developers#Linux]].
+> Need other ways? You can build miria your-self. See [[For Developers#Linux]].
 >
 > Dependencies(ex: Ubuntu Noble): `libgtk-3-0, libblkid1, liblzma5, libsecret-1-0, libmpv2`
